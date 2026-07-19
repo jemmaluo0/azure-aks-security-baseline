@@ -1,0 +1,7 @@
+flowchart LR
+    User[Engineer / Admin] --> Entra[Microsoft Entra ID]
+    Entra --> AKS[Azure Kubernetes Service]
+    AKS --> ACR[Azure Container Registry]
+    AKS --> Monitor[Azure Monitor / Log Analytics]
+    AKS --> Defender[Microsoft Defender for Cloud]
+    AKS --> WI[Workload Identity]
